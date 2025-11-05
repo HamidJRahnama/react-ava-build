@@ -1,0 +1,40 @@
+{
+  "files": {
+    "main.css": "/static/css/main.9221243a.css",
+    "main.js": "/static/js/main.d2e6ac3b.js",
+    "static/media/IRANSansXFaNum-Medium.ttf": "/static/media/IRANSansXFaNum-Medium.208ed8f203cdf2f45cf6.ttf",
+    "static/media/IRANSansXFaNum-Light.ttf": "/static/media/IRANSansXFaNum-Light.ff5fa6753f8f2fb7671f.ttf",
+    "static/media/IRANSansXFaNum-Bold.ttf": "/static/media/IRANSansXFaNum-Bold.b59c9468fec313431f81.ttf",
+    "static/media/IRANSansXFaNum-Regular.ttf": "/static/media/IRANSansXFaNum-Regular.f4567122160c464965d6.ttf",
+    "static/media/iranyekanwebthin.ttf": "/static/media/iranyekanwebthin.15df8accf6849f5cdb19.ttf",
+    "static/media/iranyekanweblight.ttf": "/static/media/iranyekanweblight.99139134ebd57c1e443b.ttf",
+    "static/media/iranyekanwebmedium.ttf": "/static/media/iranyekanwebmedium.5e4e58d1b969750544ef.ttf",
+    "static/media/iranyekanwebregular.ttf": "/static/media/iranyekanwebregular.532d4e8b25f83f6f5105.ttf",
+    "static/media/iranyekanwebbold.ttf": "/static/media/iranyekanwebbold.f1483d0d5baf60834d39.ttf",
+    "static/media/Alefba-Group.png": "/static/media/Alefba-Group.3d33a3cd9ceab025efc6.png",
+    "static/media/mic-Icon.svg": "/static/media/mic-Icon.26c7df0d8e9e9b4f9ef9453601460984.svg",
+    "static/media/speech-icon.svg": "/static/media/speech-icon.4b8eea2be63d173b8c196027e14d3da3.svg",
+    "static/media/download-Icon.svg": "/static/media/download-Icon.b2a5f531d6b0be23d28adcb9f87b726e.svg",
+    "static/media/copy-Icon.svg": "/static/media/copy-Icon.f222ce30ea39fd457260f502a968bf34.svg",
+    "static/media/archive-icon.svg": "/static/media/archive-icon.7324959b707d003ab8ce1d8ed527445a.svg",
+    "static/media/refresh-Icon.svg": "/static/media/refresh-Icon.2efacc4b14d2d21e1efb2349dbddb4fb.svg",
+    "static/media/time-icon.svg": "/static/media/time-icon.3ffb6dd9076f0ad28b4846ab4dd18ff6.svg",
+    "static/media/Word-icon.svg": "/static/media/Word-icon.aa581574fe090f357f363b745b9affb1.svg",
+    "static/media/upload-Icon.svg": "/static/media/upload-Icon.f11220a66e80c95986abfde3f6dbd804.svg",
+    "static/media/chain-Icon.svg": "/static/media/chain-Icon.01a933ab220abc02dfc01b07f5b31ded.svg",
+    "static/media/del-icon.svg": "/static/media/del-icon.a12ea5c5594f78074ffff280544676f1.svg",
+    "index.html": "/index.html",
+    "static/media/right-arrow-icon.svg": "/static/media/right-arrow-icon.d26c27cde1fae8757db1143cba59d129.svg",
+    "static/media/left-arrow-icon.svg": "/static/media/left-arrow-icon.6cba80a0e7ea962a5143e42a8aaf75ac.svg",
+    "static/media/user-Icon.svg": "/static/media/user-Icon.f7cf07e34448977256724acb35d403d8.svg",
+    "static/media/logout.svg": "/static/media/logout.44f6cf557c4e0cf155db7353a81347ff.svg",
+    "static/media/text-icon.svg": "/static/media/text-icon.1b22e9909725162f4c62a62855a91165.svg",
+    "static/media/drop-Icon.svg": "/static/media/drop-Icon.f96ba71d410705e4bd02690ea7fa8dc9.svg",
+    "main.9221243a.css.map": "/static/css/main.9221243a.css.map",
+    "main.d2e6ac3b.js.map": "/static/js/main.d2e6ac3b.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.9221243a.css",
+    "static/js/main.d2e6ac3b.js"
+  ]
+}
